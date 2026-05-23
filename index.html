@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>RUBIGA P R | Portfolio</title>
+
+    <!-- GOOGLE FONT -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- FONT AWESOME -->
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            scroll-behavior:smooth;
+        }
+
+        body{
+            font-family:'Poppins',sans-serif;
+            background:#081b29;
+            color:white;
+            overflow-x:hidden;
+        }
+
+        /* NAVBAR */
+
+        nav{
+            position:fixed;
+            top:0;
+            width:100%;
+            padding:20px 10%;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            background:rgba(0,0,0,0.3);
+            backdrop-filter:blur(10px);
+            z-index:1000;
+        }
+
+        .logo{
+            font-size:28px;
+            font-weight:700;
+            color:#00abf0;
+        }
+
+        nav ul{
+            display:flex;
+            gap:30px;
+            list-style:none;
+        }
+
+        nav ul li a{
+            text-decoration:none;
+            color:white;
+            transition:0.3s;
+            font-weight:500;
+        }
+
+        nav ul li a:hover{
+            color:#00abf0;
+        }
+
+        /* HERO SECTION */
+
+        .hero{
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+            background:linear-gradient(to right,#081b29,#0f2d42);
+            padding:20px;
+        }
+
+        .hero-content h1{
+            font-size:65px;
+            color:#00abf0;
+        }
+
+        .hero-content h3{
+            font-size:32px;
+            margin-top:10px;
+        }
+
+        .typing{
+            color:#00abf0;
+            border-right:3px solid #00abf0;
+            white-space:nowrap;
+            overflow:hidden;
+            width:0;
+            animation:typing 4s steps(35,end) infinite alternate;
+            margin:auto;
+        }
+
+        @keyframes typing{
+
+            from{
+                width:0;
+            }
+
+            to{
+                width:100%;
+            }
+
+        }
+
+        .hero-content p{
+            margin-top:20px;
+            max-width:750px;
+            font-size:18px;
+            line-height:1.8;
+        }
+
+        .btn{
+            display:inline-block;
+            margin-top:35px;
+            padding:14px 35px;
+            background:#00abf0;
+            color:#081b29;
+            border-radius:40px;
+            text-decoration:none;
+            font-weight:bold;
+            transition:0.4s;
+            box-shadow:0 0 20px #00abf0;
+        }
+
+        .btn:hover{
+            transform:scale(1.1);
+            background:white;
+        }
+
+        section{
+            padding:100px 10%;
+        }
+
+        .title{
+            text-align:center;
+            font-size:45px;
+            margin-bottom:50px;
+            color:#00abf0;
+        }
+
+        /* GLASS CARD */
+
+        .glass-card{
+            background:rgba(255,255,255,0.08);
+            backdrop-filter:blur(10px);
+            border-radius:20px;
+            padding:30px;
+            box-shadow:0 8px 32px rgba(0,0,0,0.3);
+            transition:0.4s;
+        }
+
+        .glass-card:hover{
+            transform:translateY(-8px);
+            box-shadow:0 0 25px rgba(0,171,240,0.4);
+        }
+
+        /* ABOUT */
+
+        .about-container{
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            gap:50px;
+            flex-wrap:wrap;
+        }
+
+        .about-image img{
+            width:320px;
+            height:320px;
+            object-fit:cover;
+            border-radius:50%;
+            border:5px solid #00abf0;
+            box-shadow:0 0 30px #00abf0;
+            transition:0.5s;
+        }
+
+        .about-image img:hover{
+            transform:scale(1.05);
+        }
+
+        .about-text{
+            flex:1;
+            min-width:300px;
+        }
+
+        .about-text p{
+            font-size:18px;
+            line-height:1.9;
+            margin-bottom:20px;
+        }
+
+        .highlight{
+            color:#00abf0;
+            font-weight:bold;
+        }
+
+        /* SKILLS */
+
+        .skills-grid{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:25px;
+        }
+
+        .skill-box{
+            background:rgba(255,255,255,0.08);
+            padding:25px;
+            border-radius:18px;
+            text-align:center;
+            transition:0.4s;
+            backdrop-filter:blur(10px);
+        }
+
+        .skill-box:hover{
+            transform:translateY(-10px);
+            box-shadow:0 0 20px #00abf0;
+        }
+
+        .skill-box i{
+            font-size:45px;
+            margin-bottom:15px;
+            color:#00abf0;
+        }
+
+        /* EDUCATION */
+
+        .timeline{
+            border-left:4px solid #00abf0;
+            padding-left:25px;
+        }
+
+        .timeline-item{
+            margin-bottom:40px;
+        }
+
+        .timeline-item h3{
+            color:#00abf0;
+            margin-bottom:10px;
+        }
+
+        /* PROJECTS */
+
+        .project-card ul{
+            padding-left:20px;
+            margin-top:15px;
+        }
+
+        .project-card li{
+            margin-bottom:10px;
+        }
+
+        /* CERTIFICATION */
+
+        .certificate-image{
+            width:100%;
+            max-width:500px;
+            display:block;
+            margin:auto;
+            border-radius:15px;
+            border:4px solid #00abf0;
+            box-shadow:0 0 20px rgba(0,171,240,0.4);
+            transition:0.5s;
+        }
+
+        .certificate-image:hover{
+            transform:scale(1.03);
+        }
+
+        /* CONTACT */
+
+        .contact-container{
+            text-align:center;
+        }
+
+        .contact-container p{
+            margin:15px 0;
+            font-size:18px;
+        }
+
+        .contact-container a{
+            color:#00abf0;
+            text-decoration:none;
+        }
+
+        .social-icons{
+            margin-top:25px;
+        }
+
+        .social-icons a{
+            display:inline-block;
+            width:55px;
+            height:55px;
+            line-height:55px;
+            border-radius:50%;
+            background:#00abf0;
+            color:#081b29;
+            margin:10px;
+            font-size:22px;
+            transition:0.4s;
+        }
+
+        .social-icons a:hover{
+            transform:translateY(-8px);
+            background:white;
+        }
+
+        footer{
+            text-align:center;
+            padding:25px;
+            background:#06141f;
+            margin-top:40px;
+        }
+
+        /* SCROLL ANIMATION */
+
+        .hidden{
+            opacity:0;
+            transform:translateY(50px);
+            transition:all 1s;
+        }
+
+        .show{
+            opacity:1;
+            transform:translateY(0);
+        }
+
+        /* RESPONSIVE */
+
+        @media(max-width:900px){
+
+            nav{
+                flex-direction:column;
+                gap:15px;
+            }
+
+            .hero-content h1{
+                font-size:45px;
+            }
+
+            .hero-content h3{
+                font-size:24px;
+            }
+
+            .about-container{
+                flex-direction:column;
+                text-align:center;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav>
+
+        <div class="logo">RUBIGA</div>
+
+        <ul>
+
+            <li><a href="#about">About</a></li>
+
+            <li><a href="#skills">Skills</a></li>
+
+            <li><a href="#education">Education</a></li>
+
+            <li><a href="#projects">Projects</a></li>
+
+            <li><a href="#certifications">Certificates</a></li>
+
+            <li><a href="#contact">Contact</a></li>
+
+        </ul>
+
+    </nav>
+
+    <!-- HERO -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h1>RUBIGA P R</h1>
+
+            <h3 class="typing">
+                Computer Science Engineering Student
+            </h3>
+
+            <p>
+
+                Passionate about Software Development,
+                Artificial Intelligence,
+                Full Stack Development,
+                Cloud Computing and Problem Solving.
+
+            </p>
+
+            <a href="#contact" class="btn">
+                Contact Me
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- ABOUT -->
+
+    <section id="about" class="hidden">
+
+        <h2 class="title">About Me</h2>
+
+        <div class="about-container">
+
+            <div class="about-image">
+
+                <!-- ADD YOUR PHOTO -->
+
+                <img src="profile.jpg" alt="Rubiga Photo">
+
+            </div>
+
+            <div class="about-text glass-card">
+
+                <p>
+
+                    I am <span class="highlight">RUBIGA P R</span>,
+                    a Computer Science Engineering student at
+                    College of Engineering Guindy (CEG),
+                    Anna University with a CGPA of
+                    <span class="highlight">8.5</span>.
+
+                </p>
+
+                <p>
+
+                    I have knowledge in
+                    <span class="highlight">
+                        C, C++, Java, Python, SQL,
+                        React, Cloud Computing,
+                        Edge Computing
+                    </span>
+                    and basic Spring Boot.
+
+                </p>
+
+                <p>
+
+                    I enjoy solving programming problems
+                    and building real-world software applications.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SKILLS -->
+
+    <section id="skills" class="hidden">
+
+        <h2 class="title">Skills</h2>
+
+        <div class="skills-grid">
+
+            <div class="skill-box">
+
+                <i class="fa-solid fa-code"></i>
+
+                <h3>Programming</h3>
+
+                <p>C, C++, Java, Python, SQL</p>
+
+            </div>
+
+            <div class="skill-box">
+
+                <i class="fa-solid fa-laptop-code"></i>
+
+                <h3>Web Development</h3>
+
+                <p>HTML, CSS, JavaScript, React</p>
+
+            </div>
+
+            <div class="skill-box">
+
+                <i class="fa-solid fa-server"></i>
+
+                <h3>Backend</h3>
+
+                <p>Basic Spring Boot</p>
+
+            </div>
+
+            <div class="skill-box">
+
+                <i class="fa-solid fa-database"></i>
+
+                <h3>Core Subjects</h3>
+
+                <p>DSA, DBMS, Software Engineering</p>
+
+            </div>
+
+            <div class="skill-box">
+
+                <i class="fa-solid fa-cloud"></i>
+
+                <h3>Modern Technologies</h3>
+
+                <p>AI, Cloud Computing, Edge Computing</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- EDUCATION -->
+
+    <section id="education" class="hidden">
+
+        <h2 class="title">Education</h2>
+
+        <div class="timeline">
+
+            <div class="timeline-item glass-card">
+
+                <h3>
+                    B.E Computer Science and Engineering
+                </h3>
+
+                <p>
+                    College of Engineering Guindy (CEG),
+                    Anna University
+                </p>
+
+                <p>2024 - Present</p>
+
+                <p><strong>CGPA:</strong> 8.5</p>
+
+            </div>
+
+            <div class="timeline-item glass-card">
+
+                <h3>Higher Secondary School</h3>
+
+                <p>Swami Matric HR Sec School</p>
+
+                <p>Score: 97.2%</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PROJECTS -->
+
+    <section id="projects" class="hidden">
+
+        <h2 class="title">Projects</h2>
+
+        <div class="project-card glass-card">
+
+            <h3 style="color:#00abf0;">
+
+                Stock Market Trading Simulator
+
+            </h3>
+
+            <br>
+
+            <p>
+
+                A C++ based stock market simulator developed
+                using STL and File Handling concepts.
+
+            </p>
+
+            <br>
+
+            <h4>Key Features:</h4>
+
+            <ul>
+
+                <li>Dynamic stock price simulation</li>
+
+                <li>Portfolio management</li>
+
+                <li>Transaction history tracking</li>
+
+                <li>Profit/Loss calculation</li>
+
+                <li>Persistent data storage</li>
+
+                <li>GNUPlot visualization</li>
+
+            </ul>
+
+            <br>
+
+            <h4>Technologies Used:</h4>
+
+            <p>
+
+                C++, STL, File Handling, GNUPlot
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- CERTIFICATIONS -->
+
+    <section id="certifications" class="hidden">
+
+        <h2 class="title">Certifications</h2>
+
+        <div class="glass-card">
+
+            <!-- ADD CERTIFICATE IMAGE -->
+
+            <img src="python-certificate.jpg"
+                 alt="Python Certificate"
+                 class="certificate-image">
+
+            <br><br>
+
+            <h3 style="color:#00abf0;">
+
+                Joy of Computing Using Python – NPTEL
+
+            </h3>
+
+            <br>
+
+            <p>
+
+                Successfully completed the NPTEL certification
+                course <strong>“Joy of Computing Using Python”</strong>.
+
+                Through this course, I gained knowledge in
+                Python programming concepts including
+                problem solving, loops, functions,
+                data structures, logical thinking,
+                and real-world programming applications.
+
+            </p>
+
+            <br>
+
+            <p>
+
+                This certification helped me strengthen my
+                programming skills and improve my understanding
+                of computational thinking and software development.
+
+            </p>
+
+            <br>
+
+            <a href="https://onlinecourses.nptel.ac.in/noc25_cs96/preview"
+               target="_blank"
+               class="btn">
+
+               View NPTEL Course
+
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACT -->
+
+    <section id="contact" class="hidden">
+
+        <h2 class="title">Contact</h2>
+
+        <div class="contact-container glass-card">
+
+            <p>
+
+                <i class="fa-solid fa-envelope"></i>
+
+                <a href="mailto:rubigarajarajan@gmail.com">
+
+                    rubigarajarajan@gmail.com
+
+                </a>
+
+            </p>
+
+            <p>
+
+                <i class="fa-solid fa-phone"></i>
+
+                <a href="tel:+918667062113">
+
+                    +91 8667062113
+
+                </a>
+
+            </p>
+
+            <p>
+
+                <i class="fa-brands fa-linkedin"></i>
+
+                <a href="https://www.linkedin.com/in/rubiga-pr-62765b334"
+                    target="_blank">
+
+                    LinkedIn Profile
+
+                </a>
+
+            </p>
+
+            <div class="social-icons">
+
+                <a href="#">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-linkedin"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-solid fa-envelope"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+
+            © 2026 RUBIGA P R | Portfolio Website
+
+        </p>
+
+    </footer>
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        // SCROLL ANIMATION
+
+        const hiddenElements =
+            document.querySelectorAll('.hidden');
+
+        const observer =
+            new IntersectionObserver((entries)=>{
+
+            entries.forEach((entry)=>{
+
+                if(entry.isIntersecting){
+
+                    entry.target.classList.add('show');
+
+                }
+
+            });
+
+        });
+
+        hiddenElements.forEach((el)=>
+            observer.observe(el)
+        );
+
+    </script>
+
+</body>
+
+</html>
