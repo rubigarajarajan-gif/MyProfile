@@ -263,22 +263,71 @@
             margin-bottom:10px;
         }
 
+       
         /* CERTIFICATION */
 
-        .certificate-image{
-            width:100%;
-            max-width:500px;
-            display:block;
-            margin:auto;
-            border-radius:15px;
-            border:4px solid #00abf0;
-            box-shadow:0 0 20px rgba(0,171,240,0.4);
-            transition:0.5s;
-        }
+.certificate-card {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    max-width: 1000px;
+    margin: 35px auto;
+    padding: 25px;
+    border-radius: 15px;
+}
 
-        .certificate-image:hover{
-            transform:scale(1.03);
-        }
+/* Certificate Image - Left Side */
+
+.certificate-image {
+    width: 45%;
+    max-width: 450px;
+    display: block;
+    margin: 0;
+    border-radius: 15px;
+    border: 4px solid #00abf0;
+    box-shadow: 0 0 20px rgba(0,171,240,0.4);
+    transition: 0.5s;
+}
+
+.certificate-image:hover {
+    transform: scale(1.03);
+}
+
+/* Certificate Description - Right Side */
+
+.certificate-details {
+    width: 55%;
+    text-align: left;
+}
+
+.certificate-details h3 {
+    color: #00abf0;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.certificate-details p {
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+    .certificate-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .certificate-image {
+        width: 100%;
+    }
+
+    .certificate-details {
+        width: 100%;
+        text-align: center;
+    }
+}
 
         /* CONTACT */
 
@@ -812,6 +861,34 @@
             </a>
 
         </div>
+        <!-- NPTEL Python for Data Science Certificate -->
+<div class="certificate-card glass-card">
+
+    <div class="certificate-image">
+        <img src="photo1.jpg"
+             alt="NPTEL Python for Data Science Certificate">
+    </div>
+
+    <div class="certificate-details">
+        <h3>Python for Data Science</h3>
+
+        <p><strong>Platform:</strong> NPTEL</p>
+
+        <p>
+            Successfully completed the NPTEL course
+            on Python for Data Science.
+        </p>
+
+        <p>
+            Gained knowledge of Python programming,
+            data handling, data analysis, and
+            problem-solving techniques.
+        </p>
+
+        <p><strong>Status:</strong> Successfully Completed</p>
+    </div>
+
+</div>
 
     </section>
 
